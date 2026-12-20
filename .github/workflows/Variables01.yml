@@ -44,4 +44,5 @@ jobs:
       - name: variables info
         run: echo $myvariables $enviroment
 
-      
+      - name: Repo variables
+        run: echo ${{vars.REPOVAR}}
