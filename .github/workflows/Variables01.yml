@@ -46,3 +46,6 @@ jobs:
 
       - name: Repo variables
         run: echo ${{vars.REPOVAR}}
+
+     - name: Repo Secrets
+       run: 
